@@ -23,7 +23,7 @@ Upgrading from Gallery v1 to Gallery 2 is a little different than just upgrading
 # If these tools fail, either your g1 is broken or you do not have enough memory allocated to your g1. To increase the memory given to these gallery tools: add "php_value memory_limit ''32''M" to the ".htaccess" file in your gallery directory. Fix that first, then fix any problems found by these tools, then try to migrate.
 # Rename your Gallery v1 application folder (likely '../gallery') to "g1" (We will use the original gallery folder for the Gallery 2 install).  Modify your web server configuration to reflect the folder change if necessary.  You may also need to modify your "g1" .htaccess file if you were using mod_rewrite for search-engine friendly URLs.
 # Backup the 'config.php' in your g1 folder.
-# Reconfigure your Gallery v1 install to reflect the folder change by going to <tt><nowiki>http://www.example.com/g1/setup/</nowiki></tt> Alternately, edit your 'config.php' '''and''' '.htaccess' so that your gallery will work in the new location. (see [[#Notes|Notes]] below for lines to change in 'config.php')
+# Reconfigure your Gallery v1 install to reflect the folder change by going to <tt><nowiki>http://www.example.com/g1/setup/</nowiki></tt> Alternately, edit your 'config.php' '''and''' '.htaccess' so that your gallery will work in the new location. 
 # Visit every album in your Gallery v1 site. (optional)
 
 Your Gallery v1 installation should now be bulletproof.  Hooray!  
